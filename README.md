@@ -5,7 +5,7 @@
 A full-stack **100% PVC & uPVC** interior design portfolio, scope planner, and showroom lead-capture web application inspired by DesignCafe's modern conversion-focused layout and styled in ADAL Housing Solutions' obsidian navy & brushed metallic gold brand identity. All pricing is shown as **Price varies with site measurements**.
 
 - **GitHub Pages Live Site:** https://sauban13.github.io/Adal-Housing-Solutions/
-- **Repository:** https://github.com/sauban13/Adal-Housing-Solutions
+-
 
 > **Note:** GitHub Pages hosts the Angular frontend as a static site (with automatic fallback data in `frontend/src/app/services/static-data.ts` so every page, gallery filter, project modal, and Scope Planner works seamlessly online). When running locally with Spring Boot (`localhost:8080`), the app connects directly to the Java REST API and H2 database.
 
