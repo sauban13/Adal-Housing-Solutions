@@ -2,7 +2,7 @@
 
 **Tagline:** *Where Ideas Become Reality*
 
-A full-stack **100% PVC & uPVC** interior design portfolio, scope planner, and showroom lead-capture web application inspired by DesignCafe's modern conversion-focused layout and styled in ADAL Housing Solutions' obsidian navy & brushed metallic gold brand identity. All pricing is shown as **Price varies with site measurements**.
+**100% PVC & uPVC** interior design portfolio, scope planner, and showroom lead-capture web application inspired by DesignCafe's modern conversion-focused layout and styled in ADAL Housing Solutions' obsidian navy & brushed metallic gold brand identity. All pricing is shown as **Price varies with site measurements**.
 
 - **GitHub Pages Live Site:** https://sauban13.github.io/Adal-Housing-Solutions/
 -
@@ -79,3 +79,7 @@ Open **http://localhost:4200** in your browser.
 | `GET` | `/api/inquiries` | List all saved leads |
 | `PATCH` | `/api/inquiries/{id}/status` | Update a lead's workflow status |
 | `DELETE` | `/api/inquiries/{id}` | Delete a lead |
+
+##ARCHITECTURE
+<img width="6052" height="6800" alt="sauban13-adal-housing-solutions-diagram" src="https://github.com/user-attachments/assets/c6b95287-8365-468a-b9dc-1c1f91034b8a" />
+
